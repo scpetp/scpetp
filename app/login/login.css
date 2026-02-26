@@ -1,0 +1,9 @@
+@keyframes pasarela-scroll {
+  0% { background-position: 0 0; }
+  100% { background-position: -200vw 0; }
+}
+
+.animate-pasarela {
+  animation: pasarela-scroll 60s linear infinite;
+  width: 200%;
+}
